@@ -63,7 +63,7 @@ export default function Sidebar({
           <div className="profile-divider"></div>
 
           <a
-            href="https://github.com/"
+            href="https://github.com/machubenelehlogonolo"
             target="_blank"
             rel="noreferrer"
             className="github-pill"
@@ -102,16 +102,14 @@ export default function Sidebar({
           <p>CONNECT WITH ME</p>
 
           <a
-            href="https://www.linkedin.com/"
-            target="_blank"
-            rel="noreferrer"
+            href="https://www.linkedin.com/in/machubene"
           >
             <Linkedin size={17} />
             LinkedIn
           </a>
 
           <a
-            href="https://github.com/"
+            href="https://github.com/machubenelehlogonolo"
             target="_blank"
             rel="noreferrer"
           >

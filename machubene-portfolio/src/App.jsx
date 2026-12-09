@@ -38,10 +38,12 @@ const skillCategories = ["All Skills", "Languages", "Web Tech", "Databases", "To
 
 const projects = [
   {
-    title: "Project One",
-    type: "Web Application",
-    description: "Add a short explanation of a web application you have built, the problem it solves and the technologies you used.",
-    technologies: ["React", "JavaScript", "CSS"],
+    title: "Developer Portfolio",
+    type: "Personal Project",
+    description: "A responsive portfolio built with React and Vite to present my background, technical skills, education, certificates, and contact details.",
+    image: "/projects/portfolio-screenshot.png",
+    imageAlt: "Screenshot of Machubene's developer portfolio About Me page",
+    technologies: ["React", "JavaScript", "HTML5", "CSS3", "Vite"],
     link: ""
   }
 ];
@@ -255,13 +257,18 @@ function Projects() {
       <div className="projects-grid projects-grid-single">
         {projects.map((project) => (
           <article className="project-card" key={project.title}>
-            <div className="project-art"><Code2 size={34} /></div>
+            <div className="project-art">
+              {project.image
+                ? <img src={project.image} alt={project.imageAlt} />
+                : <Code2 size={34} />}
+            </div>
             <div className="project-body">
               <span className="eyebrow">{project.type}</span>
               <h2>{project.title}</h2>
               <p>{project.description}</p>
-              <div className="tag-list">{project.technologies.map((tech) => <span key={tech}>{tech}</span>)}</div>
-              {project.link ? <a className="project-link" href={project.link} target="_blank" rel="noreferrer">View project <ExternalLink size={15} /></a> : <span className="muted small">Add your project link</span>}
+              <span className="project-tech-label">Core technologies</span>
+              <div className="tag-list project-technologies">{project.technologies.map((technology) => <span key={technology}>{technology}</span>)}</div>
+              {project.link && <a className="project-link" href={project.link} target="_blank" rel="noreferrer">View project <ExternalLink size={15} /></a>}
             </div>
           </article>
         ))}
