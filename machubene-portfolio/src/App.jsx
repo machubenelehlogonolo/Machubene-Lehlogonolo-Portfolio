@@ -44,7 +44,7 @@ const projects = [
     image: "/projects/portfolio-screenshot.png",
     imageAlt: "Screenshot of Machubene's developer portfolio About Me page",
     technologies: ["React", "JavaScript", "HTML5", "CSS3", "Vite"],
-    link: ""
+    link: "https://machubene-lehlogonolo-portfolio-rni.vercel.app/"
   }
 ];
 

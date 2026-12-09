@@ -80,7 +80,7 @@ In PowerShell, prefix each command with `npm.cmd` if `npm` is blocked by the exe
 
 ## Before publishing
 
-1. Add a live demo or repository URL to the portfolio project in `src/App.jsx` if you want visitors to open it from the project card.
+1. The portfolio project card links to its live Vercel deployment: `https://machubene-lehlogonolo-portfolio-rni.vercel.app/`.
 2. The LinkedIn and GitHub links in `src/components/Sidebar.jsx` point to Machubene's profiles; update them if those profiles change.
 3. Keep the profile image at `public/profile-photo.jpeg`, or update the image path in `Sidebar.jsx` when changing the filename.
 4. Confirm education, certificate, contact, and availability details in `src/App.jsx` are current and accurate.
