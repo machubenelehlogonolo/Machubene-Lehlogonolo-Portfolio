@@ -202,7 +202,7 @@ function AboutMe() {
       <div className="note-card about-card">
         <strong>More about me</strong>
         <p>
-          Passionate about software engineering, cloud technologies, and artificial intelligence, I strive to build efficient, user-centred solutions that solve real-world challenges. I am eager to contribute my skills, collaborate with talented teams, and continue growing as a technology professional.
+          Passionate about software development, cloud technologies, and artificial intelligence, I strive to build efficient, user-centred solutions that solve real-world challenges. I am eager to contribute my skills, collaborate with talented teams, and continue growing as a technology professional.
         </p>
         <p>
           My interests include software development and web technologies. I am open to graduate and entry-level opportunities
